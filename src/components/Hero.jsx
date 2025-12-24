@@ -1,26 +1,21 @@
-import React from 'react'
+import { ArrowDown } from "lucide-react"
 
 const Hero = () => {
   return (
-    <div className='bg-linear-to-b from-[#1a1a15] to-[#2F2F25] rounded-lg mx-4 mt-4 p-8 flex flex-col md:flex-row items-center gap-8'>
-      {/* Left Content */}
-      <div className='flex-1'>
-        <h1 className='text-6xl md:text-7xl font-bold leading-tight mb-6'>
-          DESIGN<br />&amp; FREEDOM
+    <div className='text-[#ededed] relative mx-4 flex flex-col md:flex-row items-center gap-8'>
+      <img src="../src/assets/hero-section1.png" alt=""/>
+      <div className='flex-1 absolute top-70 left-50'>
+        <h1 className='text-6xl md:text-7xl leading-tight mb-6'>
+          DESIGN<br /><span className="ml-25">&amp; FREEDOM</span>
         </h1>
-        <p className='text-gray-400 text-lg mb-8 max-w-md'>
-          Explore independent style by embracing uniqueness with our exclusive designer apparel!
-        </p>
-        <button className='bg-[#EB6E55] text-black px-6 py-3 rounded font-bold hover:bg-[#FF7F66] transition'>
-          LEARN MORE
-        </button>
-      </div>
-      
-      {/* Right Image */}
-      <div className='flex-1'>
-        <div className='bg-[#3a3a30] rounded-lg h-96 flex items-center justify-center'>
-          <div className='text-center text-gray-600'>
-            <p className='text-sm'>Hero Image Placeholder</p>
+        <div className='mt-4 flex justify-between w-250 items-center'>
+          <p className='text-lg mb-8 max-w-md ml-25'>
+            Explore independent style by embracing uniqueness with our exclusive designer apparel!
+          </p>
+          <div className=' text-[#757772] rounded font-bold flex items-center gap-2.5'>
+            <div className="icon bg-[#3D423C] p-1 rounded-full border border-[#757772]">
+              <ArrowDown className="inline-block" />
+            </div> LEARN MORE
           </div>
         </div>
       </div>

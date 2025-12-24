@@ -4,7 +4,7 @@ const Navbar = () => {
       <div className="logo p-2">
         <h1 className="text-xl font-extrabold">DVSY</h1>
       </div>
-        <div className="nav-links flex space-x-4">
+        <div className="nav-links flex space-x-4 text-sm">
             <a href="#" className="hover:underline font-bold bg-[#1F1F1F] p-2 rounded tracking-tighter text-[#787878]">DESIGNERS</a>
             <a href="#" className="hover:underline font-bold bg-[#1F1F1F] p-2 rounded tracking-tighter text-[#787878]">COLLABS</a>
             <a href="#" className="hover:underline font-bold bg-[#1F1F1F] p-2 rounded tracking-tighter text-[#787878]">EVENTS</a>

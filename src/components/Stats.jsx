@@ -9,12 +9,12 @@ const Stats = () => {
     ]
 
     return (
-        <div className='px-4 py-16 md:px-8'>
+        <div className='px-4 py-8'>
             <div className='grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12'>
                 {stats.map((stat, idx) => (
                     <div key={idx} className='text-center'>
-                        <p className='text-gray-500 text-xs tracking-widest text-left pl-17'>{stat.label}</p>
-                        <p className='text-5xl md:text-6xl font-bold text-white mb-3'>{stat.value}</p>
+                        <p className='text-[#ededed] text-xs tracking-widest text-left w-fit ml-17'>{stat.label}</p>
+                        <p className='text-5xl md:text-6xl font-bold text-[#ededed] mb-3'>{stat.value}</p>
                     </div>
                 ))}
             </div>
